@@ -1,5 +1,6 @@
 import { Check, Sparkles } from "lucide-react";
 import { WhatsAppButton } from "./WhatsAppButton";
+import { CHECKOUT_URL } from "@/lib/whatsapp";
 
 export interface Plan {
   id: string;
@@ -120,6 +121,7 @@ export function PlanCard({ plan }: { plan: Plan }) {
       <div className="mt-6 pt-2">
         <WhatsAppButton
           keyword={plan.ctaKeyword}
+          href={CHECKOUT_URL}
           label="Adquirir Lista"
           variant={plan.popular ? "primary" : "whatsapp"}
           size="md"

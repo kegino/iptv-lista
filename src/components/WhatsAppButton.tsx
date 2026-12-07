@@ -7,6 +7,8 @@ interface WhatsAppButtonProps {
   variant?: "primary" | "whatsapp" | "outline";
   size?: "sm" | "md" | "lg";
   className?: string;
+  /** Quando informado, o botão aponta para este link em vez do WhatsApp. */
+  href?: string;
 }
 
 export function WhatsAppButton({
@@ -15,6 +17,7 @@ export function WhatsAppButton({
   variant = "whatsapp",
   size = "md",
   className = "",
+  href,
 }: WhatsAppButtonProps) {
   const sizeClasses = {
     sm: "px-4 py-2 text-xs font-bold gap-1.5",
@@ -33,13 +36,13 @@ export function WhatsAppButton({
 
   return (
     <a
-      href={whatsappUrl(keyword)}
+      href={href ?? whatsappUrl(keyword)}
       target="_blank"
       rel="noopener noreferrer"
-      aria-label={`${label} via WhatsApp`}
+      aria-label={href ? label : `${label} via WhatsApp`}
       className={`inline-flex items-center justify-center rounded-xl transition-all duration-200 will-change-transform hover:-translate-y-0.5 active:translate-y-0 cursor-pointer ${sizeClasses} ${variantClasses} ${className}`}
     >
-      <MessageCircle className="size-5 shrink-0" aria-hidden="true" />
+      {href ? null : <MessageCircle className="size-5 shrink-0" aria-hidden="true" />}
       <span>{label}</span>
     </a>
   );
