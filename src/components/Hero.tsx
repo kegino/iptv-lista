@@ -1,4 +1,5 @@
 import { WhatsAppButton } from "@/components/WhatsAppButton";
+import { CHECKOUT_URL } from "@/lib/whatsapp";
 import { Zap, ListOrdered, ShieldCheck, Film } from "lucide-react";
 
 export function Hero() {
@@ -40,6 +41,7 @@ export function Hero() {
           />
           <WhatsAppButton
             keyword="Planos IPTV Lista"
+            href={CHECKOUT_URL}
             label="Conhecer Planos de Lista"
             variant="primary"
             size="lg"
