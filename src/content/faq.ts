@@ -46,6 +46,6 @@ export const FULL_FAQ: FaqItem[] = [
   },
   {
     q: "Posso utilizar a lista em mais de um aparelho ao mesmo tempo?",
-    a: "Cada acesso padrão atende a 1 tela simultânea. Você pode cadastrar a lista em vários dispositivos da casa e assistir alternadamente, ou contratar telas adicionais com desconto exclusivo.",
+    a: "Todos os planos incluem 2 telas simultâneas na assinatura padrão, permitindo assistir em dois aparelhos ao mesmo tempo. Se precisar de pontos adicionais, solicite pelo WhatsApp.",
   },
 ];
