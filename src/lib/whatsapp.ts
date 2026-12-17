@@ -9,4 +9,4 @@ export function whatsappUrl(keyword: string = "IPTV Lista"): string {
 }
 
 
-export const CHECKOUT_URL = "https://cliente.connectword.online/assinar?codigo=PROMO35-M4Z8Q3&ref=iptv-lista";
+

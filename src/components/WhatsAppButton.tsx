@@ -18,7 +18,6 @@ export function WhatsAppButton({
   variant = "whatsapp",
   size = "md",
   className = "",
-  href,
 }: WhatsAppButtonProps) {
   const sizeClasses = {
     sm: "px-4 py-2 text-xs font-bold gap-1.5",
